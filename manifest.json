@@ -1,7 +1,7 @@
 ﻿{
-  "version": "0.54.0",
+  "version": "0.55.0",
   "url": "https://raw.githubusercontent.com/alfadul881/nawa-updates/main/nawa-muse.zip",
-  "sha256": "c644e0a311fdf3e2c5db8498081c59e22e8472fa833b72b0ad821e26ae012411",
-  "publishedAt": "2026-12-19T11:28:29.408Z",
-  "signature": "09/Rzpv3GPQrmRMVJILs66qhace7d54pASuWQ6HGpy14ODgiOpPDmlBw4d5Gzka1trggVpnoQb1YPIeCRYN3AA=="
+  "sha256": "26ab33d09ff8fd62c8fa2c990bd151d47b9c021e5efc5ac563e870e411649d14",
+  "publishedAt": "2026-12-19T11:44:22.210Z",
+  "signature": "ujo08HXqlZSmto7Bny60tyOX8PGYuAFnnHu/wvztGomMFnEQ3eKeDcAekr9XDh90QLoI3Q3+GLrn5XQ3GczRDg=="
 }
